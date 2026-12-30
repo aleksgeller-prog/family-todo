@@ -1,4 +1,4 @@
-const CACHE = 'app-ac5401efc4d0'
+const CACHE = 'app-26262ea4fc9a'
 const FILES = ["./","app.js","icon-180.png","icon-512.png","manifest.webmanifest","style.css"]
 
 self.addEventListener('install', (e) => {
