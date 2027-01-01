@@ -1,5 +1,5 @@
 {
-  "name": "Список дел", "short_name": "Список дел", "lang": "ru",
+  "name": "GellersToDo", "short_name": "GellersToDo", "lang": "ru",
   "start_url": "./", "scope": "./", "display": "standalone",
   "background_color": "#f8faf6", "theme_color": "#2e6b4f",
   "icons": [
